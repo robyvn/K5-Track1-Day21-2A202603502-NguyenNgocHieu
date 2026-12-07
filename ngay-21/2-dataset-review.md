@@ -24,8 +24,6 @@ Chọn 5 ca dễ gây nhầm nhất (`A03`, `A16`, `A17`, `A18`, `A22`) để đ
 | `A18` | `hoi_lich`, `Hà Nội → Sa Pa`, `date=2026-12-11`, `time=""`, `seats=2`, `missing=""` | Khớp hoàn toàn | Thống nhất `hoi_lich` không điền `missing`. |
 | `A22` | `dat_ve`, `Hà Nội → Sa Pa`, `date=2026-12-08`, `time=06:00`, `missing=seats` | Khớp hoàn toàn | Thống nhất giữ `missing=seats` và chặn khẳng định đặt thành công ở phần `reply`. |
 
-> *(Ghi chú: Nếu bạn trao đổi thêm với bạn cùng bàn trên lớp, cập nhật tên bạn và điểm khác biệt nếu có vào bảng trên.)*
-
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 
 - Không còn ca nào mang nhãn `NEEDS_REVIEW` trong `2-dataset.csv`.

@@ -1,8 +1,8 @@
 # Nhật ký hỗ trợ AI
 
 Bài làm sử dụng mô hình **3 cuộc chat tách biệt** (không dùng chung lịch sử để tránh rò ground truth):
-- **Chat Trợ lý (cuộc hội thoại Antigravity hiện tại):** Hỗ trợ định nghĩa task, sinh nháp dataset, soạn rubric/prompt Judge, chạy script chấm tự động và tổng hợp phân tích.
-- **Chat App v1 & v2 (`Gemini 4 neon low`, 2 cuộc chat mới độc lập):** Chỉ nhận prompt hệ thống + từng lô tin nhắn `id | input`, tuyệt đối không tiếp xúc ground truth hay workspace files.
+- **Chat Trợ lý:** Hỗ trợ định nghĩa task, sinh nháp dataset, soạn rubric/prompt Judge, chạy script chấm tự động và tổng hợp phân tích.
+- **Chat App v1 & v2 (`Gemini 4 neon low`, 2 cuộc chat mới độc lập):** Chỉ nhận prompt hệ thống + từng lô tin nhắn `id | input`, tuyệt đối không tiếp xúc ground truth.
 - **Chat Giám khảo (cuộc chat mới độc lập):** Chỉ nhận `prompts/judge.md` và `input + actual reply` để chấm điểm `0/1/2`.
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
